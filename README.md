@@ -1,67 +1,122 @@
-<h1 align="center">Hi, I'm Kasra 👋</h1>
+<div align="center">
 
-<h3 align="center">
-Computer Engineering Student | Machine Learning | Data Science
-</h3>
+# Hi 👋 I'm Kasra
+
+### Computer Engineering Student • Machine Learning • Data Science
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&pause=1200&color=2EA043&center=true&vCenter=true&width=700&lines=Machine+Learning;Time-Series+Forecasting;Deep+Learning;Feature+Engineering;Open+Source+Developer;Research+Driven+AI" />
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+I'm a Computer Engineering student passionate about building reproducible Machine Learning systems.
+
+My current work focuses on:
+
+- 📈 Financial Time-Series Forecasting
+- 🤖 Deep Learning
+- 🧠 Machine Learning
+- ⚙️ Feature Engineering
+- 📊 Data Science
+- 🚀 MLOps
+- 🔬 Research-oriented AI
+
+---
+
+## 🔭 Current Focus
+
+- Bitcoin Forecasting using LSTM
+- Feature Engineering Pipeline
+- Technical Analysis Indicators
+- Data Cleaning Automation
+- ML Portfolio Projects
+
+---
+
+## 🛠 Languages & Tools
 
 <p align="center">
-Building reproducible AI projects focused on Time-Series Forecasting,
-Feature Engineering, Deep Learning and MLOps.
+
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,pandas,numpy,opencv,git,github,vscode,docker,sqlite,linux"/>
+
 </p>
 
 ---
 
-## 🚀 About Me
+## 📌 Featured Repositories
 
-- 🔬 Interested in Machine Learning Research
-- 📈 Working on Bitcoin Time-Series Forecasting
-- 🧠 Learning Deep Learning & MLOps
-- 📊 Passionate about Data Science
-- 🌱 Building Open Source Projects
-- 🎯 Goal: Research opportunities and graduate studies
-
----
-
-## 🛠 Tech Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy)
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit)
+| Project | Description |
+|----------|-------------|
+| 📈 Bitcoin Forecasting | Deep Learning & Time-Series Prediction |
+| ⚙️ Feature Engineering | Data preprocessing pipeline |
+| 📊 ML Dashboard | Interactive Streamlit Dashboard |
+| 🧠 Deep Learning | CNN & LSTM Projects |
 
 ---
 
-## 📌 Current Projects
-
-- 📊 Bitcoin Forecasting using LSTM
-- ⚙️ Feature Engineering Pipeline
-- 📈 Technical Indicator Analysis
-- 🤖 Machine Learning Portfolio
-
----
-
-## 📈 GitHub Stats
+## 📊 GitHub Statistics
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark"/>
-</p>
 
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=github-dark"/>
-</p>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true"/>
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark&hide_border=true"/>
+
 </p>
 
 ---
 
-## 📫 Contact
+## 🔥 Contribution Streak
 
-- LinkedIn: لینکدین
-- Email: ایمیل
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=github-dark-blue&hide_border=true"/>
+
+</p>
+
+---
+
+## 📈 Contribution Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=github-dark&hide_border=true"/>
+
+</p>
+
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=algolia&no-frame=true&column=4"/>
+
+</p>
+
+---
+
+## 🌍 Connect
+
+<p align="center">
+
+<a href="https://linkedin.com/in/YOUR_LINKEDIN">
+<img src="https://skillicons.dev/icons?i=linkedin"/>
+</a>
+
+<a href="mailto:YOUR_EMAIL">
+<img src="https://skillicons.dev/icons?i=gmail"/>
+</a>
+
+</p>
+
+---
+
+<div align="center">
+
+> *"Research is creating new knowledge."*
+
+</div>
